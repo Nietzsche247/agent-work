@@ -1,0 +1,12 @@
+﻿REPOSITORY                                                            TAG                DIGEST                                                                    IMAGE ID       CREATED         SIZE
+ghcr.io/open-telemetry/opentelemetry-collector-contrib/telemetrygen   latest             sha256:b341fb0837b50dcdbcd43e7adf89e763943c8f35adbb6706ab97b6a8681ada97   b341fb0837b5   6 days ago      39.7MB
+northstar-aider-runner                                                latest             sha256:834f9ba5619efa5817dd93b8f294ab6953f61b60f22b513d90efd3a5dbfde96c   834f9ba5619e   6 days ago      1.12GB
+otel/opentelemetry-collector                                          latest             sha256:6d260efde7406a1f7d731a5d9663cb6ce25fa634f3ef3ef4a69266aaae1680fd   6d260efde740   12 days ago     174MB
+n8nio/n8n                                                             latest             sha256:6c0c7650150a3fb0fd30d13160a87b5227963c36c9297b5bda618bcadfcee932   6c0c7650150a   2 weeks ago     1.64GB
+nginx                                                                 alpine             sha256:42a516af16b852e33b7682d5ef8acbd5d13fe08fecadc7ed98605ba5e3b26ab8   42a516af16b8   5 weeks ago     79.3MB
+hello-world                                                           latest             sha256:54e66cc1dd1fcb1c3c58bd8017914dbed8701e2d8c74d9262e26bd9cc1642d31   54e66cc1dd1f   6 weeks ago     20.3kB
+envoyproxy/envoy                                                      v1.32.6            sha256:16a413173825f480637655f46ddb8ad241482b3dd0e633b20eedf6a9afbb6f0d   16a413173825   4 months ago    224MB
+kindest/node                                                          v1.31.1            sha256:cd224d8da58d50907d1dd41d476587643dad2ffd9f6a4d96caf530fb3b9a5956   cd224d8da58d   11 months ago   1.49GB
+docker/desktop-cloud-provider-kind                                    v0.3.0-desktop.3   sha256:c321a5c9254942a81e592d50006029e3b7ac1a94cbd733491b30d9fb282141f3   c321a5c92549   12 months ago   582MB
+docker/desktop-containerd-registry-mirror                             v0.0.2             sha256:aadc48ce8960d2c355376fe0cfce2a2b1347a3cdb593e616ed20b267f1df9aaf   aadc48ce8960   13 months ago   46.4MB
+

@@ -1,0 +1,32 @@
+﻿Folder PATH listing for volume Windows
+Volume serial number is D839-083B
+C:\NORTH_STAR_PROJECTS\AGENT-WORK
+|   .aider.conf.yml
+|   .gitattributes
+|   .gitignore
+|   
++---docs
+|   \---_machine_docs
+|       \---NIETZSCHE2025
+|           |   Audit_Report.md
+|           |   facts.json
+|           |   
+|           +---docker
+|           |       docker-buildx.txt
+|           |       docker-compose-version.txt
+|           |       docker-contexts.txt
+|           |       docker-images.txt
+|           |       docker-info.txt
+|           |       docker-networks.txt
+|           |       docker-ps-a.txt
+|           |       docker-version.txt
+|           |       docker-volumes.txt
+|           |       
+|           \---maps
+|                   n8n-tree.txt
+|                   repo-tree.txt
+|                   
+\---scripts
+        audit-machine.ps1
+        
+

@@ -1,0 +1,17 @@
+﻿Folder PATH listing for volume Windows
+Volume serial number is D839-083B
+C:\SRV\PROJECTS\N8N
+|   config
+|   database.sqlite
+|   n8nEventLog-1.log
+|   n8nEventLog-2.log
+|   n8nEventLog-3.log
+|   n8nEventLog.log
+|   
++---binaryData
++---git
++---nodes
+|       package.json
+|       
+\---ssh
+

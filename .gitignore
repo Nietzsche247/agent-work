@@ -1,0 +1,16 @@
+# secrets, runtime state
+.env
+northstar/.env
+northstar/n8n/database.sqlite
+northstar/n8n/.n8n/
+northstar/ops/claude_api.md
+
+# optional: if you do NOT want raw docker snapshots in Git
+# docs/_machine_docs/*/docker/
+
+# keep aider config tracked
+!.aider.conf.yml
+
+
+
+

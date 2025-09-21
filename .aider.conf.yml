@@ -1,0 +1,3 @@
+﻿model: xai/grok-2-latest
+weak-model: xai/grok-3-mini-fast-latest
+map-tokens: 1024
