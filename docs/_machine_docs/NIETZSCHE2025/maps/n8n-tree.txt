@@ -1,4 +1,4 @@
-﻿Folder PATH listing for volume Windows
+Folder PATH listing for volume Windows
 Volume serial number is D839-083B
 C:\SRV\PROJECTS\N8N
 |   config
