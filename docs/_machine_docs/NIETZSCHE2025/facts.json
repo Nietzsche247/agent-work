@@ -1,6 +1,6 @@
 ﻿{
     "machine":  "NIETZSCHE2025",
-    "timestamp":  "2025-09-21_200039",
+    "timestamp":  "2025-09-21_200111",
     "repoRoot":  "C:\\North_Star_Projects\\agent-work",
     "outDir":  "C:\\North_Star_Projects\\agent-work\\docs\\_machine_docs\\NIETZSCHE2025",
     "os":  {
@@ -50,7 +50,7 @@
                    "version":  "Client:\r\n Version:           28.4.0\r\n API version:       1.51\r\n Go version:        go1.24.7\r\n Git commit:        d8eb465\r\n Built:             Wed Sep  3 20:59:40 2025\r\n OS/Arch:           windows/amd64\r\n Context:           desktop-linux\r\n\r\nServer: Docker Desktop 4.46.0 (204649)\r\n Engine:\r\n  Version:          28.4.0\r\n  API version:      1.51 (minimum version 1.24)\r\n  Go version:       go1.24.7\r\n  Git commit:       249d679\r\n  Built:            Wed Sep  3 20:57:37 2025\r\n  OS/Arch:          linux/amd64\r\n  Experimental:     false\r\n containerd:\r\n  Version:          1.7.27\r\n  GitCommit:        05044ec0a9a75232cad458027ca83437aae3f4da\r\n runc:\r\n  Version:          1.2.5\r\n  GitCommit:        v1.2.5-0-g59923ef\r\n docker-init:\r\n  Version:          0.19.0\r\n  GitCommit:        de40ad0\r\n",
                    "present":  true
                },
-    "tailscale":  "100.73.106.82   nietzsche2025        aaron@       windows -\r\n100.81.233.44   ipad-pro-12-9-6th-gen-wificellular aaron@       iOS     -\r\n100.95.158.62   iphone-15-pro-max    aaron@       iOS     -\r\n100.65.240.87   nietzsche-i9         aaron@       windows active; direct 10.0.0.48:41641, tx 337964 rx 165612\r\n100.108.47.36   omni-alienware2025   aaron@       windows -\r\n",
+    "tailscale":  "100.73.106.82   nietzsche2025        aaron@       windows -\r\n100.81.233.44   ipad-pro-12-9-6th-gen-wificellular aaron@       iOS     -\r\n100.95.158.62   iphone-15-pro-max    aaron@       iOS     -\r\n100.65.240.87   nietzsche-i9         aaron@       windows active; direct 10.0.0.48:41641, tx 348076 rx 169388\r\n100.108.47.36   omni-alienware2025   aaron@       windows -\r\n",
     "xaiReach":  "No XAI/OPENAI API key detected in env.",
     "aiderWSL":  "aider 0.86.1\r\n"
 }
