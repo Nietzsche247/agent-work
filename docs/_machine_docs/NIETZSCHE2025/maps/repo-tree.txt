@@ -1,12 +1,21 @@
 ﻿Folder PATH listing for volume Windows
 Volume serial number is D839-083B
 C:\NORTH_STAR_PROJECTS\AGENT-WORK
+|   .aider.chat.history.md
 |   .aider.conf.yml
+|   .aider.input.history
 |   .gitattributes
 |   .gitignore
 |   
++---.aider.tags.cache.v4
+|       cache.db
+|       cache.db-shm
+|       cache.db-wal
+|       
 +---docs
 |   \---_machine_docs
+|       |   NIETZSCHE2025.zip
+|       |   
 |       \---NIETZSCHE2025
 |           |   Audit_Report.md
 |           |   facts.json
