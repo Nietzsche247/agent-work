@@ -1,4 +1,4 @@
-# secrets, runtime state
+﻿# secrets, runtime state
 .env
 northstar/.env
 northstar/n8n/database.sqlite
@@ -9,9 +9,9 @@ northstar/ops/claude_api.md
 # docs/_machine_docs/*/docker/
 
 # keep aider config tracked
-!.aider.conf.yml
 
 
 
 
 .aider*
+!.aider.conf.yml
