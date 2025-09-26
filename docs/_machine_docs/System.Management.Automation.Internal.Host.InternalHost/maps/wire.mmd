@@ -1,0 +1,26 @@
+%% WIRE  System.Management.Automation.Internal.Host.InternalHost
+flowchart TD
+  Win[""System.Management.Automation.Internal.Host.InternalHost (Windows 11)""]:::w
+  Repo[""C:\North_Star_Projects\agent-work (git)""]:::f
+  Share[""C:\North_Star_Projects\aider_share""]:::f
+  WSL[""WSL2: Ubuntu""]:::s
+  Aider[""Aider in WSL (~/aider-venv/bin/aider)""]
+  XAI[(x.ai API)]
+  Docker[""Docker Desktop (WSL2 engine)""]:::d
+  N8N[""n8n container :5678""]
+
+  Win --> Repo
+  Win --> Share
+  Win --> Docker
+  Docker --> N8N
+  Win --> WSL
+  WSL --> Aider
+  Aider --> Repo
+  Aider --> XAI
+  N8N --> Share
+  N8N --> XAI
+
+classDef w fill:#1f6feb,stroke:#0d419d,stroke-width:2,color:#fff
+classDef f fill:#9a6700,stroke:#633c01,stroke-width:2,color:#fff
+classDef d fill:#8957e5,stroke:#5a32a3,stroke-width:2,color:#fff
+classDef s fill:#238636,stroke:#116329,stroke-width:2,color:#fff
