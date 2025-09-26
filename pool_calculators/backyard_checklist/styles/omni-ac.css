@@ -1,0 +1,59 @@
+/* Scope styles to our container to avoid touching the rest of the site */
+#omni-ac {
+  --omni-accent: #0f62fe;     /* adjust to your brand */
+  --omni-radius: 10px;
+  --omni-gap: 16px;
+  --omni-shadow: 0 6px 18px rgba(0,0,0,.08);
+  --omni-card-bg: #fff;
+}
+
+/* Layout / spacing (AC containers vary; these target common wrappers) */
+#omni-ac .ac-container { max-width: 1100px; margin: 0 auto; padding: 16px; }
+#omni-ac .ac-row { display: grid; grid-template-columns: repeat(12, 1fr); gap: var(--omni-gap); }
+#omni-ac .ac-col-6 { grid-column: span 6; }
+
+/* Titles */
+#omni-ac h1, #omni-ac h2, #omni-ac .ac-step-title {
+  font-weight: 700; letter-spacing: .2px; margin: 8px 0 18px;
+}
+
+/* Option “cards” (single/multi choice with images) */
+#omni-ac .ac-option-card, 
+#omni-ac .ac-card {
+  background: var(--omni-card-bg);
+  border-radius: var(--omni-radius);
+  box-shadow: var(--omni-shadow);
+  overflow: hidden;
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+#omni-ac .ac-option-card:hover { transform: translateY(-2px); }
+
+/* Option images – keep a consistent aspect ratio */
+#omni-ac .ac-option-card img { 
+  width: 100%; height: auto; aspect-ratio: 3/2; object-fit: cover; display: block;
+}
+
+/* Selected state highlight */
+#omni-ac .ac-option-card.is-selected,
+#omni-ac .ac-card.is-selected {
+  outline: 2px solid var(--omni-accent);
+  box-shadow: 0 0 0 2px var(--omni-accent) inset, var(--omni-shadow);
+}
+
+/* Primary buttons */
+#omni-ac .ac-button, #omni-ac button {
+  border-radius: 8px; border: 0;
+  background: var(--omni-accent); color: #fff; padding: 10px 16px;
+}
+
+/* Summary banner look */
+#omni-ac .ac-summary-total, #omni-ac .ac-estimate-banner {
+  background: linear-gradient(90deg, var(--omni-accent), #2b78ff);
+  color: #fff; border-radius: 12px; padding: 14px 18px; font-weight: 700;
+}
+
+/* Mobile tweaks */
+@media (max-width: 768px) {
+  #omni-ac .ac-container { padding: 8px; }
+  #omni-ac .ac-row { grid-template-columns: 1fr; }
+}

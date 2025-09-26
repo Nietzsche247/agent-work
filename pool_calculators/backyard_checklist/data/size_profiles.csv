@@ -1,0 +1,4 @@
+﻿Profile,Label,LengthFt,WidthFt,PerimeterFt,AreaSqFt
+S,Rect 12x24,12,24,72,288
+M,Rect 15x30,15,30,90,450
+L,Rect 18x36,18,36,108,648

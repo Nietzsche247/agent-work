@@ -1,0 +1,2 @@
+﻿Key,Label,ElectricRateLow,ElectricRateMed,ElectricRateHigh,GasRateLow,GasRateMed,GasRateHigh
+default,Default rates ($/ft),8,9,10,14,16,18

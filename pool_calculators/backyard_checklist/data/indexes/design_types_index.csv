@@ -1,0 +1,8 @@
+"Index","OptionId","Label"
+"1","rect_pool","Rectilinear Pool (15x30)"
+"2","freeform_pool","Freeform Pool (15x30)"
+"3","roman_pool","Roman Pool (15x30)"
+"4","spa_only","Spa Only (8x8)"
+"5","rect_pool_spa","Rectilinear Pool + Spa"
+"6","freeform_pool_spa","Freeform Pool + Spa"
+"7","roman_pool_spa","Roman Pool + Spa"

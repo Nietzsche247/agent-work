@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Omni – ActiveCalculator Builder Aide</title>
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 24px; color: #111; }
+  h1{ margin:0 0 8px } h2{ margin:18px 0 8px } small{ color:#666 }
+  table{ border-collapse: collapse; width:100%; margin:10px 0 18px; }
+  th,td{ border:1px solid #e7e7e7; padding:8px 10px; font-size:14px; }
+  th{ background:#fafafa; text-align:left }
+  code,pre{ background:#f5f7fb; padding:2px 6px; border-radius:6px }
+  .grid{ display:grid; grid-template-columns: 1fr 1fr; gap:20px; }
+</style>
+</head><body>
+<h1>Omni – ActiveCalculator Builder Aide</h1>
+<p>Use these indexes to set numeric option values in ActiveCalculator (Value = Index). Then import the matching <code>*.strict.csv</code> numeric tables for Low/Med/High.</p>
+
+<div class="grid">
+  <div>
+    <h2>Design Types</h2>
+    <table><tr><th>Index</th><th>OptionId</th><th>Label</th></tr><tr><td>1</td><td><code>rect_pool</code></td><td>Rectilinear Pool (15x30)</td></tr>
+<tr><td>2</td><td><code>freeform_pool</code></td><td>Freeform Pool (15x30)</td></tr>
+<tr><td>3</td><td><code>roman_pool</code></td><td>Roman Pool (15x30)</td></tr>
+<tr><td>4</td><td><code>spa_only</code></td><td>Spa Only (8x8)</td></tr>
+<tr><td>5</td><td><code>rect_pool_spa</code></td><td>Rectilinear Pool + Spa</td></tr>
+<tr><td>6</td><td><code>freeform_pool_spa</code></td><td>Freeform Pool + Spa</td></tr>
+<tr><td>7</td><td><code>roman_pool_spa</code></td><td>Roman Pool + Spa</td></tr>    </table>
+
+    <h2>Interior Finish</h2>
+    <table><tr><th>Index</th><th>OptionId</th><th>Label</th></tr><tr><td>1</td><td><code>plaster_white</code></td><td>White Plaster</td></tr>
+<tr><td>2</td><td><code>pebble_agg</code></td><td>Pebble / Aggregate</td></tr>
+<tr><td>3</td><td><code>quartz_polish</code></td><td>Quartz / Polished Aggregate</td></tr>    </table>
+
+    <h2>Tile</h2>
+    <table><tr><th>Index</th><th>OptionId</th><th>Label</th></tr><tr><td>1</td><td><code>tile_ceramic_6x6</code></td><td>Ceramic/Porcelain 6x6</td></tr>
+<tr><td>2</td><td><code>tile_porcelain_3x3</code></td><td>Porcelain 3x3 (mosaic)</td></tr>
+<tr><td>3</td><td><code>tile_glass_mosaic</code></td><td>Glass Mosaic (premium)</td></tr>    </table>
+
+    <h2>Coping</h2>
+    <table><tr><th>Index</th><th>OptionId</th><th>Label</th></tr><tr><td>1</td><td><code>coping_concrete_bullnose</code></td><td>Concrete (Bullnose)</td></tr>
+<tr><td>2</td><td><code>coping_precast</code></td><td>Precast Concrete</td></tr>
+<tr><td>3</td><td><code>coping_natural_stone</code></td><td>Natural Stone</td></tr>    </table>
+  </div>
+
+  <div>
+    <h2>Deck</h2>
+    <table><tr><th>Index</th><th>OptionId</th><th>Label</th></tr><tr><td>1</td><td><code>deck_concrete_brush</code></td><td>Brushed Concrete</td></tr>
+<tr><td>2</td><td><code>deck_pavers</code></td><td>Concrete Pavers</td></tr>
+<tr><td>3</td><td><code>deck_stone</code></td><td>Natural Stone Deck</td></tr>
+<tr><td>4</td><td><code>deck_wood</code></td><td>Wood/Composite Deck</td></tr>    </table>
+
+    <h2>Cover</h2>
+    <table><tr><th>Index</th><th>OptionId</th><th>Label</th></tr><tr><td>1</td><td><code>cover_solar</code></td><td>Solar Cover (included)</td></tr>
+<tr><td>2</td><td><code>cover_auto</code></td><td>Automatic Cover</td></tr>    </table>
+
+    <h2>Amenities</h2>
+    <table><tr><th>Index</th><th>OptionId</th><th>Label</th></tr><tr><td>1</td><td><code>sun_shelf</code></td><td>Sun Shelf (tanning ledge)</td></tr>
+<tr><td>2</td><td><code>bubblers_pair</code></td><td>Bubblers (pair)</td></tr>
+<tr><td>3</td><td><code>deck_jets_4</code></td><td>Deck Jets (set of 4)</td></tr>
+<tr><td>4</td><td><code>fire_pit</code></td><td>Fire Pit (built‑in)</td></tr>
+<tr><td>5</td><td><code>water_bowls_pair_led</code></td><td>LED Water Bowls (pair)</td></tr>
+<tr><td>6</td><td><code>in_floor_cleaning</code></td><td>In‑Floor Cleaning System</td></tr>
+<tr><td>7</td><td><code>ozone_system</code></td><td>Ozone / UV Sanitizer</td></tr>
+<tr><td>8</td><td><code>automation</code></td><td>Automation (app control)</td></tr>
+<tr><td>9</td><td><code>spa_addition</code></td><td>Spa Addition (toggle only)</td></tr>    </table>
+
+    <h2>Spa Size + Elevation</h2>
+    <table><tr><th>Index</th><th>Key</th><th>Label</th></tr><tr><td>1</td><td><code>6_0</code></td><td>6 ft / +0 in</td></tr>
+<tr><td>2</td><td><code>6_6</code></td><td>6 ft / +6 in</td></tr>
+<tr><td>3</td><td><code>6_18</code></td><td>6 ft / +18 in</td></tr>
+<tr><td>4</td><td><code>7_0</code></td><td>7 ft / +0 in</td></tr>
+<tr><td>5</td><td><code>7_6</code></td><td>7 ft / +6 in</td></tr>
+<tr><td>6</td><td><code>7_18</code></td><td>7 ft / +18 in</td></tr>
+<tr><td>7</td><td><code>8_0</code></td><td>8 ft / +0 in</td></tr>
+<tr><td>8</td><td><code>8_6</code></td><td>8 ft / +6 in</td></tr>
+<tr><td>9</td><td><code>8_18</code></td><td>8 ft / +18 in</td></tr>    </table>
+  </div>
+</div>
+
+<h2>Summary formulas (paste into AC)</h2>
+<pre>EstLow  = BaseLow + FinishLow + TileLow + CopingLow + DeckLow + CoverLow + AmenLow  + SpaAdjLow  + SecondPumpLow
+EstMed  = BaseMed + FinishMed + TileMed + CopingMed + DeckMed + CoverMed + AmenMed  + SpaAdjMed  + SecondPumpMed
+EstHigh = BaseHigh+ FinishHigh+ TileHigh+ CopingHigh+ DeckHigh+ CoverHigh+ AmenHigh + SpaAdjHigh + SecondPumpHigh</pre>
+
+<h2>Concurrency pattern</h2>
+<pre>SpaActive          = (IsSpaBase=1) OR (SpaAdditionToggle=1)
+AmenityGpmSum      = sum(lookup(amenities_gpm.strict.csv) over selected)
+JetCount           = 8    // default; can be dynamic later
+GpmPerJet          = 10
+ConcurrencyLimit   = 90
+SecondPumpByGpm    = IF(SpaActive, JetCount*GpmPerJet + AmenityGpmSum > ConcurrencyLimit, 0)
+SecondPumpByMatrix = MAX(lookup(amenities_force_second.strict.csv) over selected)
+NeedsDedicated     = MAX(lookup(amenities_requires_dedicated.strict.csv) over selected)
+NeedsSecondPump    = MAX(SecondPumpByMatrix, SecondPumpByGpm)
+SecondPumpLow/Med/High = IF(NeedsSecondPump, 2500/3000/3500, 0)</pre>
+
+</body></html>

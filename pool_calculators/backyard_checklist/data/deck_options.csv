@@ -1,0 +1,5 @@
+"OptionId","Label","Low","Medium","High","Description","Image","unit_rate_low","unit_rate_medium","qty_source","included_qty_high","compat_group","pricing_mode","unit_rate_high","included_qty_medium","taxable","included_qty_low"
+"deck_concrete_brush","Brushed Concrete","0","0","0","Broom finish concrete deck (~up to 500–600 sq ft) included.","deck_brushed_concrete_600x400px.jpg","0","0","none","1","","fixed","0","1","1","1"
+"deck_pavers","Concrete Pavers","5000","7000","10000","Interlocking pavers; upgraded look; higher material + install cost.","deck_pavers_600x400px.jpg","0","0","none","1","","fixed","0","1","1","1"
+"deck_stone","Natural Stone Deck","8000","10000","12000","Travertine/stone tile deck; elegant and stays cooler; premium.","deck_natural_stone_600x400px.jpg","0","0","none","1","","fixed","0","1","1","1"
+"deck_wood","Wood/Composite Deck","12000","13500","15000","Specialty deck sections; maintenance varies; often custom‑quoted.","deck_wood_600x400px.jpg","0","0","none","1","","fixed","0","1","1","1"

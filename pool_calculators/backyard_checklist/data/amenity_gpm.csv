@@ -1,0 +1,10 @@
+﻿OptionId,Label,Gpm,Notes
+sun_shelf,Sun Shelf (tanning ledge),0,Structural ledge only (no flow)
+bubblers_pair,Bubblers (pair),20,Two bubblers ~10 GPM each
+deck_jets_4,Deck Jets (set of 4),24,Approx 6 GPM each
+water_bowls_pair_led,LED Water Bowls (pair),30,Approx 15 GPM each
+in_floor_cleaning,In-Floor Cleaning System,0,Not concurrent with spa soaking in most cases
+ozone_system,Ozone or UV Sanitizer,0,No meaningful GPM
+automation,Automation (app control),0,No meaningful GPM
+fire_pit,Fire Pit (built-in),0,No meaningful GPM
+spa_addition,Spa Addition (toggle only),0,Use spa lookup for cost; do not count GPM here

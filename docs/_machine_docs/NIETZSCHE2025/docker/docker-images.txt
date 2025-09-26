@@ -1,7 +1,7 @@
 ﻿REPOSITORY                                                            TAG                DIGEST                                                                    IMAGE ID       CREATED         SIZE
-ghcr.io/open-telemetry/opentelemetry-collector-contrib/telemetrygen   latest             sha256:b341fb0837b50dcdbcd43e7adf89e763943c8f35adbb6706ab97b6a8681ada97   b341fb0837b5   6 days ago      39.7MB
-northstar-aider-runner                                                latest             sha256:834f9ba5619efa5817dd93b8f294ab6953f61b60f22b513d90efd3a5dbfde96c   834f9ba5619e   6 days ago      1.12GB
-otel/opentelemetry-collector                                          latest             sha256:6d260efde7406a1f7d731a5d9663cb6ce25fa634f3ef3ef4a69266aaae1680fd   6d260efde740   12 days ago     174MB
+ghcr.io/open-telemetry/opentelemetry-collector-contrib/telemetrygen   latest             sha256:b341fb0837b50dcdbcd43e7adf89e763943c8f35adbb6706ab97b6a8681ada97   b341fb0837b5   7 days ago      39.7MB
+northstar-aider-runner                                                latest             sha256:834f9ba5619efa5817dd93b8f294ab6953f61b60f22b513d90efd3a5dbfde96c   834f9ba5619e   7 days ago      1.12GB
+otel/opentelemetry-collector                                          latest             sha256:6d260efde7406a1f7d731a5d9663cb6ce25fa634f3ef3ef4a69266aaae1680fd   6d260efde740   13 days ago     174MB
 n8nio/n8n                                                             latest             sha256:6c0c7650150a3fb0fd30d13160a87b5227963c36c9297b5bda618bcadfcee932   6c0c7650150a   2 weeks ago     1.64GB
 nginx                                                                 alpine             sha256:42a516af16b852e33b7682d5ef8acbd5d13fe08fecadc7ed98605ba5e3b26ab8   42a516af16b8   5 weeks ago     79.3MB
 hello-world                                                           latest             sha256:54e66cc1dd1fcb1c3c58bd8017914dbed8701e2d8c74d9262e26bd9cc1642d31   54e66cc1dd1f   6 weeks ago     20.3kB

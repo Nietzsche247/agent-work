@@ -1,4 +1,4 @@
-Folder PATH listing for volume Windows
+﻿Folder PATH listing for volume Windows
 Volume serial number is D839-083B
 C:\NORTH_STAR_PROJECTS\AGENT-WORK
 |   .aider.chat.history.md
@@ -17,8 +17,10 @@ C:\NORTH_STAR_PROJECTS\AGENT-WORK
 |       |   NIETZSCHE2025.zip
 |       |   
 |       \---NIETZSCHE2025
+|           |   .Rhistory
 |           |   Audit_Report.md
 |           |   facts.json
+|           |   zip audit-map.zip
 |           |   
 |           +---docker
 |           |       docker-buildx.txt
@@ -35,6 +37,8 @@ C:\NORTH_STAR_PROJECTS\AGENT-WORK
 |                   n8n-tree.txt
 |                   repo-tree.txt
 |                   
++---pool_calculators
+|   \---backyard_checklist
 \---scripts
         audit-machine.ps1
         

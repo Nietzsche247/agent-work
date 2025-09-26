@@ -1,0 +1,4 @@
+"OptionId","Label","Low","Medium","High","Description","Image","unit_rate_low","unit_rate_medium","qty_source","included_qty_high","compat_group","pricing_mode","unit_rate_high","included_qty_medium","taxable","included_qty_low"
+"plaster_white","White Plaster","0","0","0","Standard white plaster included in base.","finish_white_plaster_600x400px.jpg","0","0","none","1","","fixed","0","1","1","1"
+"pebble_agg","Pebble / Aggregate","5000","6500","8000","Exposed aggregate finish (PebbleTec/WetEdge style). Durable, textured, many colors.","finish_pebble_aggregate_600x400px.jpg","0","0","none","1","","fixed","0","1","1","1"
+"quartz_polish","Quartz / Polished Aggregate","6000","7500","9000","Polished aggregate/quartz blend. Smooth feel, premium look, high durability.","finish_quartz_polished_600x400px.jpg","0","0","none","1","","fixed","0","1","1","1"

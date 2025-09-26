@@ -1,0 +1,8 @@
+OptionId,Label,Low,Medium,High,Description,Image
+rect_pool,Rectilinear Pool (15x30),50000,55000,60000,"Straight-line rectangle ~90' perimeter, up to 6' depth. Includes base equipment, lighting, and white plaster.","rectangular_pool_15x30_6ftdepth_600x400px.jpg"
+freeform_pool,Freeform Pool (15x30),50000,56000,62000,"Organic curved shape ~90' perimeter, up to 6' depth. Includes base equipment, lighting, and white plaster.","freeform_pool_15x30_6ftdepth_600x400px.jpg"
+roman_pool,Roman Pool (15x30),52000,57000,62000,"Rectangular with Roman ends ~90' perimeter, up to 6' depth. Includes base equipment and white plaster.","roman_pool_15x30_6ftdepth_600x400px.jpg"
+spa_only,Spa Only (8x8),15000,20000,25000,"Standalone in‑ground spa (~8' wide, ~32' perimeter), benches + ~8 jets + heater.","spa_round_8ft_600x400px.jpg"
+rect_pool_spa,Rectilinear Pool + Spa,65000,72000,80000,"15x30 pool + attached 7x7 spa (6–8 jets). Base equipment incl. heater.","rectangular_pool_with_spa_600x400px.jpg"
+freeform_pool_spa,Freeform Pool + Spa,65000,74000,82000,"Freeform pool + attached 7x7 spa. Base equipment incl. heater.","freeform_pool_with_spa_600x400px.jpg"
+roman_pool_spa,Roman Pool + Spa,67000,75000,83000,"Roman pool + attached 7x7 spa. Base equipment incl. heater.","roman_pool_with_spa_600x400px.jpg"

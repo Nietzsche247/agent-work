@@ -1,0 +1,8 @@
+﻿"OptionId","IsSpaBase","IsPoolOnly"
+"rect_pool","0","1"
+"freeform_pool","0","1"
+"roman_pool","0","1"
+"spa_only","1","0"
+"rect_pool_spa","1","0"
+"freeform_pool_spa","1","0"
+"roman_pool_spa","1","0"

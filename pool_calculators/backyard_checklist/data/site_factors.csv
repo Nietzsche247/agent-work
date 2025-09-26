@@ -1,0 +1,5 @@
+﻿AccessClass,Label,ExcavationFactorLow,ExcavationFactorMed,ExcavationFactorHigh,RockRiskAdderLow,RockRiskAdderMed,RockRiskAdderHigh,HaulFee
+easy,Easy (wide access),1.00,1.00,1.00,0,500,1000,0
+standard,Standard,1.03,1.05,1.07,500,1200,2000,0
+tight,Tight/Alley,1.08,1.12,1.15,1000,2000,3500,500
+crane,Crane Required,1.10,1.15,1.20,1500,3000,5000,2500

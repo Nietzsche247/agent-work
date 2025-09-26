@@ -1,0 +1,4 @@
+"OptionId","Label","Low","Medium","High","Description","Image","unit_rate_low","unit_rate_medium","qty_source","included_qty_high","compat_group","pricing_mode","unit_rate_high","included_qty_medium","taxable","included_qty_low"
+"tile_ceramic_6x6","Ceramic/Porcelain 6x6","0","0","0","Standard 6x6 waterline tile included.","tile_ceramic_6x6_600x400px.jpg","0","0","none","1","","fixed","0","1","1","1"
+"tile_porcelain_3x3","Porcelain 3x3 (mosaic)","1000","1500","2000","Smaller format mosaic tile band for custom look.","tile_porcelain_3x3_600x400px.jpg","0","0","none","1","","fixed","0","1","1","1"
+"tile_glass_mosaic","Glass Mosaic (premium)","5000","6500","8000","Iridescent glass tile accents; high‑end appearance; labor/material premium.","tile_glass_mosaic_600x400px.jpg","0","0","none","1","","fixed","0","1","1","1"

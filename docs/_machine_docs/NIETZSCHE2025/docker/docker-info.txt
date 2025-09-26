@@ -42,9 +42,9 @@
 
 Server:
  Containers: 7
-  Running: 4
+  Running: 3
   Paused: 0
-  Stopped: 3
+  Stopped: 4
  Images: 10
  Server Version: 28.4.0
  Storage Driver: overlayfs

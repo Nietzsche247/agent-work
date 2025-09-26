@@ -1,0 +1,4 @@
+"OptionId","Label","Low","Medium","High","Description","Image","unit_rate_low","unit_rate_medium","qty_source","included_qty_high","compat_group","pricing_mode","unit_rate_high","included_qty_medium","taxable","included_qty_low"
+"coping_concrete_bullnose","Concrete (Bullnose)","0","0","0","Poured‑in‑place concrete bullnose coping. Included.","coping_concrete_bullnose_600x400px.jpg","0","0","none","1","","fixed","0","1","1","1"
+"coping_precast","Precast Concrete","1500","2000","3000","Manufactured coping pieces; consistent shape; modest upgrade.","coping_precast_concrete_600x400px.jpg","0","0","none","1","","fixed","0","1","1","1"
+"coping_natural_stone","Natural Stone","5000","6000","7000","Travertine/limestone/flagstone coping; cool surface; luxury look.","coping_natural_stone_600x400px.jpg","0","0","none","1","","fixed","0","1","1","1"
