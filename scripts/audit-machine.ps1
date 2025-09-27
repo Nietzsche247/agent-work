@@ -173,13 +173,13 @@ $dockerVer
 ### \`docker info\`
 $(Head $dockerInfo 80)
 
-> Full raw snapshots saved under: \`docs/_machine_docs/$MachineName/docker/\`  
+> Full raw snapshots saved under: \`docs/_machine_docs/$MachineName/docker/\`
 > (\`docker-ps-a.txt\`, \`docker-images.txt\`, \`docker-volumes.txt\`, \`docker-networks.txt\`, \`docker-contexts.txt\`, \`docker-buildx.txt\`, \`docker-version.txt\`, \`docker-info.txt\`, \`docker-compose-version.txt\`, and \`settings.json\` if present)
 
 ## 4) Optional tools
-- **tailscale status:**  
+- **tailscale status:**
 $tailscale
-- **Aider in WSL:**  
+- **Aider in WSL:**
 $aiderInfo
 
 ## 5) Maps (current layout)

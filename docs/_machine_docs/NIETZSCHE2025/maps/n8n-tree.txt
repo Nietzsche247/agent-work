@@ -7,11 +7,10 @@ C:\SRV\PROJECTS\N8N
 |   n8nEventLog-2.log
 |   n8nEventLog-3.log
 |   n8nEventLog.log
-|   
+|
 +---binaryData
 +---git
 +---nodes
 |       package.json
-|       
+|
 \---ssh
-

@@ -6,22 +6,22 @@ C:\NORTH_STAR_PROJECTS\AGENT-WORK
 |   .aider.input.history
 |   .gitattributes
 |   .gitignore
-|   
+|
 +---.aider.tags.cache.v4
 |       cache.db
 |       cache.db-shm
 |       cache.db-wal
-|       
+|
 +---docs
 |   \---_machine_docs
 |       |   NIETZSCHE2025.zip
-|       |   
+|       |
 |       \---NIETZSCHE2025
 |           |   .Rhistory
 |           |   Audit_Report.md
 |           |   facts.json
 |           |   zip audit-map.zip
-|           |   
+|           |
 |           +---docker
 |           |       docker-buildx.txt
 |           |       docker-compose-version.txt
@@ -32,14 +32,12 @@ C:\NORTH_STAR_PROJECTS\AGENT-WORK
 |           |       docker-ps-a.txt
 |           |       docker-version.txt
 |           |       docker-volumes.txt
-|           |       
+|           |
 |           \---maps
 |                   n8n-tree.txt
 |                   repo-tree.txt
-|                   
+|
 +---pool_calculators
 |   \---backyard_checklist
 \---scripts
         audit-machine.ps1
-        
-

@@ -6,4 +6,3 @@ b5744319f57656d51a6851ea069d876ab639cbb66cefb721287e428e1fa90e57   kindest/node:
 46470e693e165c79d439fc662f92cbcecdf9da52526f50ef1eadc329c7b82688   n8nio/n8n:latest                                                "tini -- /docker-entrypoint.sh"                     7 days ago     Exited (1) 4 days ago                                   northstar-n8n-main-1
 5c48f05e628ac86f47c85635d1b54d19705fac8873d067d65ecbb4f377f6c990   otel/opentelemetry-collector:latest                             "/otelcol --config=/etc/otelcol/config.yaml"        7 days ago     Exited (0) 4 days ago                                   northstar-otel-collector-1
 c23aed57f4071faae23b217e1b3bf38aefa747dc7d416af7e0107331e4ba5195   northstar-aider-runner                                          "bash -lc 'aider --version && tail -f /dev/null'"   7 days ago     Exited (255) 5 days ago                                 northstar-aider-runner-1
-

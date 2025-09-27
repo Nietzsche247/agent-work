@@ -1,25 +1,25 @@
 ﻿# Audit Report — NIETZSCHE2025
-_Last updated: 
+_Last updated:
 
 **Output folder:** $OutDir
 **Repo root:** $(C:\North_Star_Projects\agent-work ?? 'not detected')
 **Docker present:** **True**
 **WSL present:** **True**
-**xAI reachability:** xAI /models HTTP status: A Using variable cannot be retrieved. A Using 
-variable can be used only with Invoke-Command, 
-Start-Job, or InlineScript in the script 
-workflow. When it is used with Invoke-Command, 
-the Using variable is valid only if the script 
+**xAI reachability:** xAI /models HTTP status: A Using variable cannot be retrieved. A Using
+variable can be used only with Invoke-Command,
+Start-Job, or InlineScript in the script
+workflow. When it is used with Invoke-Command,
+the Using variable is valid only if the script
 block is invoked on a remote computer.
 At C:\North_Star_Projects\agent-work\scripts\aud
 it-machine.ps1:109 char:22
-+ ...  Safe-Run { & curl.exe -s -o NUL -w $fmt 
++ ...  Safe-Run { & curl.exe -s -o NUL -w $fmt
 -H ("Authorization: Bearer " ...
 +                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : InvalidOperation: 
+    + CategoryInfo          : InvalidOperation:
     (:) [], RuntimeException
-    + FullyQualifiedErrorId : UsingWithoutInvok 
+    + FullyQualifiedErrorId : UsingWithoutInvok
    eCommand
 
 ## 1) System & Hardware
@@ -39,39 +39,39 @@ it-machine.ps1:109 char:22
 
 ## 2) WSL
 ### \wsl --status\
-D e f a u l t   D i s t r i b u t i o n :   U b u n t u 
- 
- D e f a u l t   V e r s i o n :   2 
- 
- 
+D e f a u l t   D i s t r i b u t i o n :   U b u n t u
+
+ D e f a u l t   V e r s i o n :   2
+
+
 
 
 ### \wsl --version\
-W S L   v e r s i o n :   2 . 6 . 1 . 0 
- 
- K e r n e l   v e r s i o n :   6 . 6 . 8 7 . 2 - 1 
- 
- W S L g   v e r s i o n :   1 . 0 . 6 6 
- 
- M S R D C   v e r s i o n :   1 . 2 . 6 3 5 3 
- 
- D i r e c t 3 D   v e r s i o n :   1 . 6 1 1 . 1 - 8 1 5 2 8 5 1 1 
- 
- D X C o r e   v e r s i o n :   1 0 . 0 . 2 6 1 0 0 . 1 - 2 4 0 3 3 1 - 1 4 3 5 . g e - r e l e a s e 
- 
- W i n d o w s   v e r s i o n :   1 0 . 0 . 2 6 1 0 0 . 6 5 8 4 
- 
- 
+W S L   v e r s i o n :   2 . 6 . 1 . 0
+
+ K e r n e l   v e r s i o n :   6 . 6 . 8 7 . 2 - 1
+
+ W S L g   v e r s i o n :   1 . 0 . 6 6
+
+ M S R D C   v e r s i o n :   1 . 2 . 6 3 5 3
+
+ D i r e c t 3 D   v e r s i o n :   1 . 6 1 1 . 1 - 8 1 5 2 8 5 1 1
+
+ D X C o r e   v e r s i o n :   1 0 . 0 . 2 6 1 0 0 . 1 - 2 4 0 3 3 1 - 1 4 3 5 . g e - r e l e a s e
+
+ W i n d o w s   v e r s i o n :   1 0 . 0 . 2 6 1 0 0 . 6 5 8 4
+
+
 
 
 ### \wsl -l -v\
-    N A M E                             S T A T E                       V E R S I O N 
- 
- *   U b u n t u                         R u n n i n g                   2 
- 
-     d o c k e r - d e s k t o p         R u n n i n g                   2 
- 
- 
+    N A M E                             S T A T E                       V E R S I O N
+
+ *   U b u n t u                         R u n n i n g                   2
+
+     d o c k e r - d e s k t o p         R u n n i n g                   2
+
+
 
 
 ## 3) Docker
@@ -188,18 +188,18 @@ Server:
  Total Memory: 94.13GiB
 ... (truncated 17 more lines)
 
-> Full raw snapshots saved under: \docs/_machine_docs/NIETZSCHE2025/docker/\  
+> Full raw snapshots saved under: \docs/_machine_docs/NIETZSCHE2025/docker/\
 > (\docker-ps-a.txt\, \docker-images.txt\, \docker-volumes.txt\, \docker-networks.txt\, \docker-contexts.txt\, \docker-buildx.txt\, \docker-version.txt\, \docker-info.txt\, \docker-compose-version.txt\, and \settings.json\ if present)
 
 ## 4) Optional tools
-- **tailscale status:**  
+- **tailscale status:**
 100.73.106.82   nietzsche2025        aaron@       windows -
 100.81.233.44   ipad-pro-12-9-6th-gen-wificellular aaron@       iOS     offline
 100.95.158.62   iphone-15-pro-max    aaron@       iOS     -
 100.65.240.87   nietzsche-i9         aaron@       windows active; direct 10.0.0.48:41641, tx 393056 rx 267216
 100.108.47.36   omni-alienware2025   aaron@       windows -
 
-- **Aider in WSL:**  
+- **Aider in WSL:**
 aider 0.86.1
 
 

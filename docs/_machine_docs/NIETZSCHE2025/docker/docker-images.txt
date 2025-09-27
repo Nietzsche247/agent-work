@@ -9,4 +9,3 @@ envoyproxy/envoy                                                      v1.32.6   
 kindest/node                                                          v1.31.1            sha256:cd224d8da58d50907d1dd41d476587643dad2ffd9f6a4d96caf530fb3b9a5956   cd224d8da58d   11 months ago   1.49GB
 docker/desktop-cloud-provider-kind                                    v0.3.0-desktop.3   sha256:c321a5c9254942a81e592d50006029e3b7ac1a94cbd733491b30d9fb282141f3   c321a5c92549   12 months ago   582MB
 docker/desktop-containerd-registry-mirror                             v0.0.2             sha256:aadc48ce8960d2c355376fe0cfce2a2b1347a3cdb593e616ed20b267f1df9aaf   aadc48ce8960   13 months ago   46.4MB
-

@@ -18,7 +18,7 @@
 }
 
 /* Option “cards” (single/multi choice with images) */
-#omni-ac .ac-option-card, 
+#omni-ac .ac-option-card,
 #omni-ac .ac-card {
   background: var(--omni-card-bg);
   border-radius: var(--omni-radius);
@@ -29,7 +29,7 @@
 #omni-ac .ac-option-card:hover { transform: translateY(-2px); }
 
 /* Option images – keep a consistent aspect ratio */
-#omni-ac .ac-option-card img { 
+#omni-ac .ac-option-card img {
   width: 100%; height: auto; aspect-ratio: 3/2; object-fit: cover; display: block;
 }
 
