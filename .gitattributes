@@ -1,7 +1,11 @@
 * text=auto eol=lf
+
+# Windows scripts stay CRLF
 *.ps1 text eol=crlf
 *.bat text eol=crlf
 *.cmd text eol=crlf
+
+# Common text formats normalized to LF
 *.sh   text eol=lf
 *.yml  text eol=lf
 *.yaml text eol=lf

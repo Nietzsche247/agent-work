@@ -1,17 +1,26 @@
-﻿# secrets, runtime state
+# OS / editors
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+*.code-workspace
+
+# Python
+__pycache__/
+*.pyc
+.venv/
 .env
-northstar/.env
-northstar/n8n/database.sqlite
-northstar/n8n/.n8n/
-northstar/ops/claude_api.md
+dist/
+build/
 
-# optional: if you do NOT want raw docker snapshots in Git
-# docs/_machine_docs/*/docker/
+# Node
+node_modules/
+.npm/
+.pnpm-store/
 
-# keep aider config tracked
-
-
-
-
-.aider*
-!.aider.conf.yml
+# Archives
+*.zip
+*.7z
+*.tar
+*.gz
