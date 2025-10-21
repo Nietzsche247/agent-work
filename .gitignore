@@ -24,3 +24,28 @@ node_modules/
 *.7z
 *.tar
 *.gz
+
+# Python virtualenv & build
+.venv*/
+venv/
+venv*/
+env/
+env*/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Python ignores
+*.py[cod]
+__pycache__/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+.venv/
+.venv*/
+**/.venv*/
