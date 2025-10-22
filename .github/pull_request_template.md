@@ -1,4 +1,4 @@
-﻿## What / Why
+## What / Why
 <!-- Problem, context, rationale -->
 
 ## How
@@ -26,5 +26,3 @@
 - [ ] Docs/README updated
 - [ ] No secrets in code/logs/PR
 - [ ] Labels applied: codex, feat|fix|docs|refactor
-
-

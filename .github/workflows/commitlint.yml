@@ -1,4 +1,4 @@
-﻿name: Commit message lint
+name: Commit message lint
 on:
   pull_request:
     types: [opened, synchronize, reopened, edited]
