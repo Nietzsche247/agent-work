@@ -1,4 +1,4 @@
-﻿## What / Why
+## What / Why
 <!-- Problem, context, rationale -->
 
 ## How

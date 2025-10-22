@@ -1,4 +1,4 @@
-﻿name: Branch name lint
+name: Branch name lint
 on:
   pull_request:
     types: [opened, synchronize, reopened, edited]
@@ -15,7 +15,8 @@ jobs:
         shell: bash
         run: |
           BRANCH="${GITHUB_HEAD_REF}"
-          if [[ ! "$BRANCH" =~ ^codex/([a-z0-9._-]+/)?[a-z0-9._-]+-[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
-            echo "::error::Branch '$BRANCH' must match codex/{feature}-{YYYY-MM-DD} or codex/{scope}/{feature}-{YYYY-MM-DD}"
-            exit 1
+          if [[ "$BRANCH" =~ ^codex(/[^/]+)?/[a-z0-9._-]+-[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
+            exit 0
           fi
+          echo "::error::Branch '$BRANCH' must match codex/{feature}-{YYYY-MM-DD} or codex/{scope}/{feature}-{YYYY-MM-DD}"
+          exit 1
