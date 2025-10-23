@@ -1,14 +1,13 @@
-* text=auto eol=lf
-
-# Windows scripts keep CRLF (consumed by Windows tools)
-*.ps1 text eol=crlf
-*.bat text eol=crlf
-*.cmd text eol=crlf
-
-# Normalize common text to LF
-*.sh   text eol=lf
+* text=auto
 *.yml  text eol=lf
 *.yaml text eol=lf
 *.md   text eol=lf
-*.toml text eol=lf
-*.csv  text eol=lf
+*.sh   text eol=lf
+*.py   text eol=lf
+*.js   text eol=lf
+*.ts   text eol=lf
+*.json text eol=lf
+*.cjs  text eol=lf
+*.ps1  text eol=crlf
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
