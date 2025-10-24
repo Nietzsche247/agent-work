@@ -1,18 +1,10 @@
-# Default: auto text normalization
-* text=auto
-
-# Cross?platform code/docs/CI use LF
-*.yml  text eol=lf
-*.yaml text eol=lf
-*.md   text eol=lf
+# Normalize endings & encodings
+*.ps1  text eol=crlf working-tree-encoding=UTF-8
+*.psm1 text eol=crlf working-tree-encoding=UTF-8
+*.psd1 text eol=crlf working-tree-encoding=UTF-8
 *.sh   text eol=lf
-*.py   text eol=lf
-*.js   text eol=lf
-*.ts   text eol=lf
-*.json text eol=lf
-*.cjs  text eol=lf
-
-# Windows-native scripts stay CRLF
-*.ps1  text eol=crlf
-*.bat  text eol=crlf
-*.cmd  text eol=crlf
+*.md   text=auto
+*.yml  text=auto
+*.yaml text=auto
+*.json text=auto
+.githooks/* text eol=lf
