@@ -1,10 +1,2 @@
-# Normalize endings & encodings
-*.ps1  text eol=crlf working-tree-encoding=UTF-8
-*.psm1 text eol=crlf working-tree-encoding=UTF-8
-*.psd1 text eol=crlf working-tree-encoding=UTF-8
-*.sh   text eol=lf
-*.md   text=auto
-*.yml  text=auto
-*.yaml text=auto
-*.json text=auto
-.githooks/* text eol=lf
+*.ps1  text eol=crlf
+*.psm1 text eol=crlf
